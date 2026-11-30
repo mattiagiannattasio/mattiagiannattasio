@@ -6,9 +6,9 @@ on github i keep the small tools i build for my own creative workflow: claude sk
 
 **latest on [youtube](https://www.youtube.com/@mattia_giannattasio)**
 <!-- BLOG-POST-LIST:START -->
+- [a short story about trains](https://www.youtube.com/shorts/4papslG66dE)
+- [why light matters more than your camera](https://www.youtube.com/shorts/TE0B3IkSJ5c)
 - [a visual poem about finding your own path](https://www.youtube.com/shorts/Ncf9qjDGTcw)
-- [the app where i keep every idea](https://www.youtube.com/shorts/WpBNcpNo0Ng)
-- [i found the camera that started everything](https://www.youtube.com/shorts/V9jEm2JWMf0)
 <!-- BLOG-POST-LIST:END -->
 
 [site](https://mattiagiannattasio.com) · [youtube](https://www.youtube.com/@mattia_giannattasio) · [instagram](https://www.instagram.com/mattia_giannattasio/) · [newsletter](https://giannattasiomattia.substack.com)
